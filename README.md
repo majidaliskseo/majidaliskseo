@@ -1,3 +1,5 @@
+![Majid Ali SEO Portfolio banner](banner.png)
+
 # Majid Ali
 
 ## SEO Specialist
