@@ -19,3 +19,7 @@ Local SEO and AI Search
 Portfolio: https://majidaliskseo.github.io/
 
 LinkedIn: https://www.linkedin.com/in/majid-ali-sk-0a1663239/
+
+Facebook: https://facebook.com/mianmajid.ali.716
+
+Instagram: https://www.instagram.com/majidali.sk/
