@@ -8,10 +8,11 @@ Local SEO and AI Search
 
 ### Skills
 
-1. Technical SEO
-2. Local SEO
-3. AI Search
-4. Content Strategy
+1. Search Engine Optimization
+2. Technical SEO
+3. Local Search Optimization
+4. AI Search
+5. Content Strategy
 
 ### Links
 
